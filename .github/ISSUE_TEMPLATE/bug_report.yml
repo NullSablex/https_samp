@@ -1,0 +1,47 @@
+name: Bug report
+description: Something the plugin does wrong, or does not do at all.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: The smallest Pawn code that shows the problem.
+      render: pawn
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Plugin version, server (SA-MP or open.mp) and operating system.
+      placeholder: "1.0.0, open.mp 1.4, Linux x64"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Server log
+      description: The relevant lines, with passwords and keys removed.
+      render: text
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the plugin it is about.
+      options:
+        - "Requests (HTTP, TLS, cookies)"
+        - "Pawn API (include, natives)"
+        - "Not sure / general"
+    validations:
+      required: false
